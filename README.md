@@ -29,6 +29,7 @@ I have searched the internet and I have found some of the open source 3D and 2D 
    7. SagCAD
    8. Piglet Drawing Editor
    9. DESI-III
+   10. [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) ([truedraftcad.com](https://www.truedraftcad.com)) → open-source (AGPL-3.0) browser-native 2D/3D architectural floor plan CAD with AIA-layered AutoCAD R12 `.DXF` import/export, true-to-scale Blueprint PDF, and watertight `.STL` export
 
 # Sculpting:
 
